@@ -7,7 +7,7 @@ you are reading the stories of the people who make things.*
 **The maker is the hero, not the product.** Story first, product second, always.
 
 ## Live URL
-> _Added after deployment:_ **<LIVE URL HERE>**
+**https://roguecoachteams-bot.github.io/nobody-tells-the-story/**
 
 ## What's inside
 - `index.html` — home (story-led hero, editorial maker cards, "the hands behind the
